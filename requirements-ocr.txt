@@ -1,0 +1,3 @@
+# Offline OCR for dose-page images. Needs Python 3.12 or older.
+rapidocr-onnxruntime>=1.4
+pillow>=10

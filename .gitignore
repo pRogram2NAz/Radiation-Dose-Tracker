@@ -1,0 +1,24 @@
+# local database and logs (demo data is rebuilt by seed_demo.py)
+dose_tracker.db
+dose_tracker.db-shm
+dose_tracker.db-wal
+*.db
+*.db-journal
+run_log.txt
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# local backups of earlier versions
+_backup*/
+radiation_backup*/
+Radiation_backup*/
